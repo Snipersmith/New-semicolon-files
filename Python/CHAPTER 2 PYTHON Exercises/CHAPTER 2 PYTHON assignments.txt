@@ -1,0 +1,12 @@
+CHAPTER 2 PYTHON 
+2.1 
+a. x = 2
+b. Value of 2+2=4
+c. x=
+d. 5=5
+
+2.2. input () will always hold a string except you type cast it.
+
+2.3 print ("Congratulations!, You earned an A")
+
+2.4 

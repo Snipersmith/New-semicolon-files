@@ -1,0 +1,39 @@
+CHAPTER 2
+JAVA ASSINGMENT
+OKAFOR STANLEY
+2.7
+a. Comment
+b. if statement
+c. Division and modules
+d. Inner
+e. Variables
+
+2.8
+a.System.out.print("Enter an interger")
+b.Int a = b * c;
+// program performs a sample payroll calculation
+
+2.9
+a. false 
+b. true
+c. true
+d. true
+
+2.10
+a. x = 10 
+b. Value of 5 * 1 = 5
+c. x is 5 and y is 1
+d. 6 is not equal to 5
+
+2.11
+
+b.System.out.print("m = m + 1")
+
+2.12
+a. y = a * x * x + 2;
+b. y = a * x * x (5 * x ) + 2
+d. y = a * (x * x) + 5 * x + 2;
+
+2.13
+Output 5 + (2 * 4) = 13
+(5 * 2 ) + 4 = 14
