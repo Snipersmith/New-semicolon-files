@@ -18,8 +18,7 @@ return counter;
 
 
 /* public static boolean isOdd(int number){
-
- 
+d
         return number % 2 == 1;
     }*/ 
 

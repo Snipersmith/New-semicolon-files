@@ -15,7 +15,6 @@ print(get_list_length(list))
 
 
 
-
 def get_minimum_number(numbers):
 	minimum_number = numbers[0]
 	for number in numbers:
@@ -25,8 +24,6 @@ def get_minimum_number(numbers):
 
 numbers = [8,4,9,2,5,7,3]	
 print(get_minimum_number(numbers))
-
-
 
 
 
@@ -53,6 +50,15 @@ print (get_sum_of_square(value))
 
 
 
+
+def get_square(value):
+	result value = []
+	for number in value:
+		result_value.append(number ** 2)
+	result result_value
+value = [2,3,4,6]
+ptint(get_square(value))
+		
 
 
 

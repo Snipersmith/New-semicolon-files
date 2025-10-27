@@ -1,0 +1,67 @@
+numbers = [1,2,3,4,5]
+
+def is_square(numbers):
+
+	return numbers **2
+
+squared  = list(map(is_square,numbers))
+
+print(squared)
+
+
+
+
+
+
+numbers_2 = [1,2,3,4,5,6]
+
+def is even(numbers_2)
+
+	return numbers **2
+
+new_list = list(filter(is_even, numbers_new))
+
+print(new_list)
+
+
+
+words = ["apple", "banana", "cherry"]
+
+def get_string_lenght(words):
+
+	return len(words)
+
+words_lenght = list(map(get_string_lenght,words))
+
+print(word_lenght)
+
+
+
+word = ["apple", "banana", "cherry", "kiwi", "grapes"]
+
+def get_word_greater_than_five(words):
+
+	return len(words) <= 5
+
+selected = list(filter(get_word_greater_than_five,words))
+
+print(selected)
+
+
+
+
+from functools import reduce 
+
+words = ["i", "love", "python", "snacks"]
+
+
+
+def adding_hyphen(words,hyphen):
+
+	return words + "-" + hyphen
+
+print(reduce(adding_hypehen,words))
+
+
+
+

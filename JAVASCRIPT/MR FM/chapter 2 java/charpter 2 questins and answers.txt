@@ -1,0 +1,13 @@
+2.7 a) comments
+ b) 
+ c) 
+ d) nested
+ e) variable
+
+2.8 a) System.out.print("Enter an integer: ")
+	int index = input.nextint();
+    b)
+    c) // Program performs a simple payroll calculation
+
+
+2.22 prints    

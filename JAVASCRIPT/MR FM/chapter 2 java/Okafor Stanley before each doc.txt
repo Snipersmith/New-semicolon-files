@@ -1,0 +1,8 @@
+Okafor Stanley
+
+@BeforeEach
+is a method that, Runs before each test in your program (it's, setup)
+
+@AfterEach
+is a method that, Runs before each test in your program (it's cleans up )
+
