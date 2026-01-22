@@ -8,7 +8,7 @@ public static void main(String [] args){
 
 	String Dog = ("Woof! Dogs are awesome");
 	
-	if (name.Ingnorecase("Dogs")){
+	if (name.Ignorecase("Dogs")){
 	System.out.print("Woof! Dogs are awesome!");
 
 
